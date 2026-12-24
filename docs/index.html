@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8f2">
+<meta name="description" content="Set weekly schedules and daily limits for distracting websites and Windows applications. FocusGuard keeps your rules and usage on your PC.">
+<title>FocusGuard — Website and app blocker for Windows</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23146867'/%3E%3Cpath d='M9 25V8H24M9 16H21' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="schedule.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#146867"/><path d="M9 25V8H24M9 16H21" stroke="white" stroke-width="3.2" fill="none"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6H18V18"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15l3 3 5-5"/></symbol>
+<symbol id="timer" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m6 2 2-2m-8 8 3-4"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0110 0v3m-5 5v2"/></symbol>
+</defs></svg>
+<header class="wrap">
+<a href="./" class="brand"><svg aria-hidden="true"><use href="#logo"/></svg>FocusGuard</a>
+<nav aria-label="Main"><a href="#setup">Get started</a><a href="#questions">FAQ</a><a class="git" href="https://github.com/rubjy/FocusGuard">GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></nav>
+</header>
+<main>
+<section class="hero wrap">
+<div class="intro">
+<div class="overline"><span class="win" aria-hidden="true"></span> Windows desktop <span> / </span> v1.11.0</div>
+<h1>Give distractions<br>a <em>closing time.</em></h1>
+<p>Choose when websites and apps can open, set daily limits, and add a wait before changing your rules. Your rules and usage stay on your PC.</p>
+<div class="actions"><a class="button" href="https://github.com/rubjy/FocusGuard/releases/download/v1.11.0/FocusGuard-1.11.0-Setup-x64.exe"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download for Windows</a>
+<a class="more" href="https://github.com/rubjy/FocusGuard/releases/tag/v1.11.0">Release notes <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div>
+<div class="fine">Windows 10 22H2 or 11 · x64 · Unsigned installer · <a href="#checks">Verify file</a></div>
+</div>
+<div class="demo" aria-label="Interactive example of a weekday rule" role="group">
+<div class="art">
+<svg id="land" viewBox="0 -45 600 365" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop id="zenith" stop-color="#80c9cf"/><stop offset=".7" id="horizon" stop-color="#ffedc5"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fffbd8" stop-opacity=".8"/><stop offset="1" stop-color="#fff7be" stop-opacity="0"/></radialGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#ffdf9c"/><stop offset=".5" stop-color="#8cc9b9"/><stop offset="1" stop-color="#4a9a93"/></linearGradient>
+<path id="tree" d="M0 0-3 15-1 14-6 26-3 25-9 39-5 37-12 53-6 51-15 69-8 68-19 88-2 84-2 96H2V84L18 88 8 68 14 70 6 50 11 53 4 36 9 39 3 24 6 26 1 14 3 16Z"/>
+<g id="grove"><use href="#tree" transform="translate(0 10) scale(.54)"/><use href="#tree" transform="translate(11) scale(.75)"/><use href="#tree" transform="translate(23 16) scale(.48)"/><use href="#tree" transform="translate(31 4) scale(.6)"/><use href="#tree" transform="translate(42 18) scale(.47)"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 -45H600V320H0Z"/>
+<g id="sun" transform="translate(361 112)"><circle r="148" fill="url(#glow)"/><circle r="43" fill="#fffad3"/></g>
+<g fill="none" stroke="#204c51" stroke-width="2" stroke-linecap="round"><path d="M432 106q7 0 11 6 3-6 12-8M461 91q5-1 8 4 3-4 9-5m-56 36q4-1 7 3 3-4 7-4"/></g>
+<path fill="#8eb6ab" d="M0 158 114 116l52 38 26-6 28 9 62-38 13 6 14-3 42 29 30-8 68 29 86-60 65 30v132H0Z"/>
+<path fill="#609c94" d="m0 98 60 24 12-4 65 37 29 6 44 23 65-14 43 6 38 13 67-36 28 1 82-50 67-17v167H0Z"/>
+<path fill="#3b807f" d="M0 113q61 22 99 56l20 4 24 17 67-3 58 7 58 16 74-19 29-17 37-6 62-35 72-20v118H0Z"/>
+<path fill="url(#water)" d="M0 208H600V320H0Z"/>
+<path fill="#fff3bd" opacity=".8" d="M310 211h87l-32 3 57 2-99 1 24-3zm-38 12h106l-70 3zm61 7h91l-65 3zm-40 8h69l-34 2zm35 11h43l-28 2z"/>
+<g fill="#215d60">
+<path d="M0 145 75 172l52 21 51 5 17 9 56 6-133 4 111 8L0 244ZM600 119l-74 45-22 21-48 19-35 6 95 4-81 9 165 6Z"/>
+<use href="#grove" transform="translate(120 168) scale(.6)"/><use href="#grove" transform="translate(145 178) scale(.45)"/><use href="#grove" transform="translate(484 144) scale(.78)"/><use href="#grove" transform="translate(453 174) scale(.47)"/>
+</g>
+<g fill="#16474b">
+<path d="M0 122q75 63 156 97l104 26-110 6 157 35H0ZM600 157q-72 63-177 78l-30 8 129 3-144 31h222Z"/>
+<use href="#grove" transform="translate(50 110) scale(1.8)"/><use href="#grove" transform="translate(129 188) scale(.73)"/><use href="#grove" transform="translate(503 134) scale(1.45)"/><use href="#grove" transform="translate(458 177) scale(.94)"/>
+</g>
+<g fill="#102f36"><path d="M0 189q123 30 202 76l62 23q128-13 196-36l140-45v120H0Z"/>
+<use href="#grove" transform="translate(-10 122) scale(2.15)"/><use href="#tree" transform="translate(67 137) scale(1.42)"/><use href="#grove" transform="translate(94 162) scale(1.52)"/><use href="#grove" transform="translate(156 220) scale(.96)"/><use href="#grove" transform="translate(518 108) scale(2.5)"/><use href="#tree" transform="translate(577 41) scale(2.86)"/><use href="#grove" transform="translate(431 188) scale(1.34)"/><use href="#grove" transform="translate(365 235) scale(.74)"/></g>
+</svg>
+<div class="example">Example schedule</div>
+<output for="hour" id="clock">10:30 AM</output>
+</div>
+<div class="controls">
+<div class="title"><div><strong>Study hours</strong><small>Weekdays · 9 AM – noon</small></div><span id="status" aria-live="polite">Games blocked</span></div>
+<label for="hour">Move the slider to try a different time</label>
+<input id="hour" type="range" min="420" max="900" step="15" value="630" aria-valuetext="10:30 AM">
+<div class="marks" aria-hidden="true"><span>7 AM</span><span>9 AM</span><span>Noon</span><span>3 PM</span></div>
+</div>
+</div>
+</section>
+<section class="features wrap" aria-label="Features">
+<article><svg class="icon" aria-hidden="true"><use href="#calendar"/></svg><h2>Plan your week</h2><p>Block games on weekday mornings or allow only study sites during class. A schedule can run past midnight.</p></article>
+<article><svg class="icon" aria-hidden="true"><use href="#timer"/></svg><h2>Set daily limits</h2><p>Give a site 20 minutes or three openings a day. Add a longer wait each time you come back.</p></article>
+<article><svg class="icon" aria-hidden="true"><use href="#lock"/></svg><h2>Lock your settings</h2><p>Choose how long to wait before editing a rule. Keep the window open for the countdown or close it to start over.</p></article>
+</section>
+<section id="setup"><div class="wrap setup">
+<div><div class="overline">Get started</div><h2>Try your first rule</h2>
+<ol><li><strong>Run the installer.</strong> Setup needs administrator approval to add the Windows service. Start with an empty blacklist.</li>
+<li><strong>Open Groups → New group.</strong> Select Blacklist, set your hours, save, and add an app or website. Leave both daily limits at zero to block it immediately during those hours.</li>
+<li><strong>For websites, enable browser protection</strong> in Settings. Restart the browser, then use Check browser routing to test it.</li></ol>
+<a class="more" href="https://github.com/rubjy/FocusGuard/blob/main/GUIDE.md">Read the full guide <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+</div>
+<figure><a href="groups.png"><img src="groups.png" width="1030" height="570" loading="lazy" alt="Open the full-size FocusGuard Groups screen with sample schedules"></a><figcaption>FocusGuard on Windows · Sample groups</figcaption></figure>
+</div></section>
+<section id="questions" class="wrap faq"><div><div class="overline">FAQ</div><h2>Before you install</h2></div>
+<div class="answers">
+<details id="checks"><summary>How do I check the installer?</summary><p>Version 1.11.0 is unsigned. In the folder containing the download, run this PowerShell command and compare the result with <a href="https://github.com/rubjy/FocusGuard/releases/download/v1.11.0/SHA256SUMS.txt">the release checksums</a>.</p><code>Get-FileHash .\FocusGuard-1.11.0-Setup-x64.exe -Algorithm SHA256</code><p>A match checks the downloaded file against the release. It cannot verify who made it.</p></details>
+<details><summary>What does FocusGuard change on my PC?</summary><p>Setup installs a local service and a tray app that starts at sign-in by default. Scheduled rules can close running apps, so save your work first. Browser protection is optional and changes machine-wide proxy policies. It can conflict with a VPN or an existing proxy.</p></details>
+<details><summary>Which browsers can I use?</summary><p>FocusGuard includes proxy settings for Chrome, Edge, Firefox, and Brave. Only traffic through the proxy is covered. Cached pages may stay visible and background connections may count toward limits. Check routing in each browser before relying on a rule. See <a href="https://github.com/rubjy/FocusGuard/blob/main/VERIFICATION.md">what has been tested</a>, including the limits of Windows 11 testing.</p></details>
+<details><summary>What stays private?</summary><p>FocusGuard keeps settings and usage data on this computer. It has no account or telemetry. The local proxy checks destination names and ports. HTTPS content stays encrypted. Your browser still contacts the sites you visit.</p></details>
+<details><summary>How do I stop or remove it?</summary><p>Closing the window leaves FocusGuard in the tray. Choose Quit from the tray menu to stop enforcement. To uninstall, use Windows Settings → Apps → FocusGuard Desktop or the <a href="https://github.com/rubjy/FocusGuard/releases/download/v1.11.0/FocusGuard-1.11.0-Uninstall-x64.exe">standalone uninstaller</a>. Uninstalling deletes your settings and usage history. Restart browsers afterward.</p></details>
+</div></section>
+</main>
+<footer class="wrap"><a class="brand" href="./"><svg aria-hidden="true"><use href="#logo"/></svg>FocusGuard</a><a href="https://github.com/rubjy/FocusGuard">Source code</a><a href="https://github.com/rubjy/FocusGuard/issues">Report an issue</a></footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+﻿# Import into the currently selected website list.
+# Replace these reserved example domains with the sites you want to manage.
+example.com
+docs.example.org
+*.video.example.net
