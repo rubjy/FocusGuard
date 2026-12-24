@@ -61,3 +61,7 @@ To check the proxy against a local HTTPS test site, run `python tests/https.py` 
 [Architecture notes](PLAN.md) · [Report a problem](https://github.com/rubjy/FocusGuard/issues) · [Project website files](docs)
 
 If you report a bug, include your Windows and browser versions, the FocusGuard version, and a minimal example using sample domains. Omit personal rules, paths, and browsing records.
+
+## License
+
+FocusGuard, including the source code and Windows binaries for version 1.11.0, is available under the [BSD Zero Clause License (0BSD)](LICENSE). You can use, modify, redistribute, and sell it without giving credit or publishing your changes. The software comes without warranty.
